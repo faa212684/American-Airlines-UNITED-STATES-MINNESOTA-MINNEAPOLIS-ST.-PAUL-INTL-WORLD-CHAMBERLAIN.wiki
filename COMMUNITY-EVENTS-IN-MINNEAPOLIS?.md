@@ -1,1 +1,1 @@
-###, ###, ### ### ### ### ### ### ### ### ### ### ### ### #
+![](https://www.eventbrite.com/e/minneapolis-career-fair-tickets-497881716617?aff=ebdssbdestsearch)###, ###, ### ### ### ### ### ### ### ### ### ### ### ### #
